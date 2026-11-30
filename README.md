@@ -65,6 +65,23 @@ uv run --env-file .env marvel-loader list
 
 Re-loading the same data under the same version is skipped, not duplicated.
 
+Or, with no host Postgres port (as on exoweb), run the loader in Docker:
+
+```sh
+docker compose run --rm loader load manifests/by-publication/25MaElAb.yaml
+```
+
+## Deploying (exoweb)
+
+Copy `.env.example` to `.env`, then:
+
+- delete the `COMPOSE_FILE` line, so Postgres gets no host port;
+- set `API_PORT=11742` (bound to `127.0.0.1`; Edd's proxy adds HTTPS);
+- set `MARVEL_DATA_DIR=/mnt/data/marveldb` (it must contain `refs/marvel.bib`);
+- change the passwords.
+
+Then `docker compose up -d --build`.
+
 ## Status
 
 - Postgres schema, loader, and read-only API working.

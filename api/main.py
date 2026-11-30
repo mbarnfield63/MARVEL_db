@@ -116,8 +116,15 @@ class Transition(BaseModel):
     note: str | None
 
 
-pool = ConnectionPool(os.environ["API_DATABASE_URL"], kwargs={"row_factory": dict_row}, max_size=20, open=False)
+pool = ConnectionPool(
+    os.environ["API_DATABASE_URL"],
+    kwargs={"row_factory": dict_row},
+    max_size=20,
+    open=False,
+    check=ConnectionPool.check_connection,
+)
 # max_size: the site build fetches every run in parallel; 4 (the default) times out.
+# check: drops connections a Postgres restart killed, instead of returning 500s.
 
 
 @asynccontextmanager

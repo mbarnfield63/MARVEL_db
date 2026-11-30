@@ -1,0 +1,6 @@
+# Local-only: publishes Postgres on localhost for psql and host-side uv runs.
+# Enabled by COMPOSE_FILE in .env; never enable on exoweb (shared host).
+services:
+  db:
+    ports:
+      - "127.0.0.1:${POSTGRES_PORT:-5432}:5432"

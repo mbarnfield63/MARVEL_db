@@ -1,9 +1,10 @@
 services:
   db:
     image: postgres:17-alpine
+    restart: unless-stopped
     env_file: .env
-    ports:
-      - "${POSTGRES_PORT:-5432}:5432"
+    # No host port: the API and loader reach it as db:5432 on the compose
+    # network. Local host access (psql, uv run) comes from docker-compose.dev.yml.
     volumes:
       - pgdata:/var/lib/postgresql/data
       - ./schema:/docker-entrypoint-initdb.d:ro   # *.sql applied once, on empty volume
@@ -15,12 +16,30 @@ services:
 
   api:
     build: .
+    image: marveldb-app
+    restart: unless-stopped
     environment:
       API_DATABASE_URL: postgresql://marvel_readonly:${MARVEL_READONLY_PASSWORD}@db:5432/${POSTGRES_DB}
     volumes:
-      - ./data:/app/data:ro   # raw published files served by /runs/{id}/files
+      - ${MARVEL_DATA_DIR:-./data}:/app/data:ro   # raw published files served by /runs/{id}/files
     ports:
-      - "${API_PORT:-8000}:8000"
+      - "127.0.0.1:${API_PORT:-8000}:8000"   # exoweb: API_PORT=11742, behind Edd's proxy
+    depends_on:
+      db:
+        condition: service_healthy
+
+  # On-command ingest; not started by `up`.
+  #   docker compose run --rm loader load manifests/by-publication/<key>.yaml
+  loader:
+    build: .
+    image: marveldb-app
+    profiles: [loader]
+    entrypoint: ["uv", "run", "--no-sync", "marvel-loader"]
+    environment:
+      DATABASE_URL: postgresql://${POSTGRES_USER}:${POSTGRES_PASSWORD}@db:5432/${POSTGRES_DB}
+    volumes:
+      - ${MARVEL_DATA_DIR:-./data}:/app/data:ro   # must include refs/marvel.bib
+      - ./manifests:/app/manifests:ro
     depends_on:
       db:
         condition: service_healthy
