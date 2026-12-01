@@ -85,9 +85,9 @@ Then `docker compose up -d --build`.
 ## Status
 
 - Postgres schema, loader, and read-only API working.
-- 31 runs loaded from 19 publications, covering 29 isotopologues: CO (6), CO2 (12),
-  VO (2 runs), PN (2 runs), H3+, H2D+, D2H+, AlO, TiO, SO, CN, HD18O, and HOCl.
-- 11 runs are v4 (CO, VO, TiO, H3+ family), AlO is v3, and the other 19 are
+- 30 runs loaded from 18 publications, covering 28 isotopologues: CO (6), CO2 (12),
+  VO (2 runs), PN (2 runs), H3+, H2D+, D2H+, AlO, TiO, SO, CN, and HOCl.
+- 11 runs are v4 (CO, VO, TiO, H3+ family), AlO is v3, and the other 18 are
   version `unknown`. Versions get filled in on a full re-load once version
   parsing exists for each source.
 - Public website: [`MARVELdb_online`](https://github.com/mbarnfield63/MARVELdb_online),
