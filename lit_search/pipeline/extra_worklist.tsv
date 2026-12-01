@@ -1,0 +1,37 @@
+rank	doi	year	first_author	title	molecules_mentioned	has_marvel_data_guess	data_location	notes
+310	10.1016/j.jqsrt.2011.06.004	2011	Jacquinet-Husson	The 2009 edition of the GEISA spectroscopic database		extra		openalex:MARVEL-I; openalex:MARVEL-II
+311	10.1038/s42004-026-02031-5	2026	Al-Nashash	Measured active rotational-vibrational energy levels (MARVEL) analysis of high-resolution rovibrational spectra of H12C14N		extra		openalex:MARVEL-I; openalex:MARVEL-II; openalex:MARVEL-III; wos:wos_zz_20261125.tsv
+312	10.1093/mnras/staf2135	2025	Yurchenko	ExoMol line lists – LXIII. ExoMol line lists for 12 isotopologues of CO2		extra		openalex:MARVEL-I; openalex:MARVEL-IV; wos:wos_zz_20261125.tsv
+313	10.1093/mnras/stag1279	2026	Somogyi	ExoMol line lists – LXVII: empirical magnetic dipole and electric quadrupole spectra of the infrared bands of oxygen (O2)		extra		openalex:MARVEL-I; wos:wos_zz_20261125.tsv
+314	10.48550/arxiv.2605.13060	2026	Oliveira	Rotational energy levels in the ground vibrational state of methane with kHz-level accuracy from comb-referenced double-resonance and Lamb-dip spectroscopies		extra		openalex:MARVEL-I
+315	10.1016/j.jqsrt.2026.110111	2026	Barnfield	Automated AFGL quantum number assignment for CO2 isotopologues using a graph neural network		extra		openalex:MARVEL-I; wos:wos_zz_20261125.tsv
+316	10.1093/mnras/stag1446	2026	Grahill-Bland	ExoMol line lists – LXIX. A ro-vibrational line list for the NO+ molecular ion		extra		openalex:MARVEL-I; wos:wos_zz_20261125.tsv
+317	10.1002/9781394474394.ch6	2026	Császár	A Network Approach to High‐Resolution and Precision Spectroscopy		extra		openalex:MARVEL-I; openalex:MARVEL-II; openalex:MARVEL-III
+318	10.1016/j.physo.2026.100472	2026	Tata	QORE: An opacity-maturity framework for atmospheres from M dwarfs to exoplanets		extra		openalex:MARVEL-I; wos:wos_zz_20261125.tsv
+319	10.1093/rasti/rzag081	2026	Corey	A formal update of the ExoMol database collection		extra		openalex:MARVEL-I
+320		2015	Varga	ReSpecTh: a joint reaction kinetics, spectroscopy, and thermochemistry information system		extra		openalex:MARVEL-I; openalex:MARVEL-II
+321		2016	Brackertz	Analyse komplexer Molekülspektren		extra		openalex:MARVEL-I
+322		2014	Truong	Quantitative atomic gas spectroscopy for the determination of the Boltzmann constant and primary thermometry		extra		openalex:MARVEL-I
+323	10.70675/d154d5bbzb245z4d51zbb18z7852dfefbd65	2011	Leshchishina	Etude expérimentale et théorique su spectre d'absorption de la vapeur d'eau vers 800nm et de la bande a¹ÎgøX³Ôgñ de l'oxygène vers 1.27 micron par spectroscopie d'absorption à très haute sensibilité		extra		openalex:MARVEL-I
+324	10.70675/bfea5a8fza361z45e5z9fa7zeb4426c1b365	2013	Kochanov	Contribution à la modélisation de spectres moléculaires à partir de surfaces d'énergie potentielle et d'Hamiltoniens effectifs : applications aux banques de données spectroscopiques		extra		openalex:MARVEL-I
+325		2017	Stoltmann	Development and application of a diode laser spectrometer for the measurement of isotope anomalies in carbon dioxide		extra		openalex:MARVEL-I
+326		2019	Coles	Theoretical rotational-vibrational spectroscopy of XY3-type molecules of industrial relevance		extra		openalex:MARVEL-I
+327	10.5281/zenodo.1493892	2018	Chubb	Rotation-Vibration Spectra of Linear Acetylene for Characterising Astrophysical Atmospheres		extra		openalex:MARVEL-I
+328		2019	Darby-Lewis	Beryllium mono-hydride : electron collision and spectroscopic modelling for fusion plasmas		extra		openalex:MARVEL-I; openalex:MARVEL-II
+329	10.1017/s1743921319006343	2019	Tennyson	The ExoMol project: An update		extra		openalex:MARVEL-I; openalex:MARVEL-II; openalex:MARVEL-III
+330	10.48550/arxiv.2101.05134	2021	Vasilenko	Modelling the Vibration-Rotation Energy Levels of D218O molecule with Effective Hamiltonian Method		extra		openalex:MARVEL-I
+331	10.14232/phd.1627	2013	Barna	Referenciaértékek származtatása a kísérleti és számításos kémiában		extra		openalex:MARVEL-I
+332	10.70675/44b12df9z583ez4c35zac08z0091885c1bd9	2024	Panek	Hot Jupiter's transmission spectroscopy at the eve of JWST observations		extra		openalex:MARVEL-I
+333	10.1103/w9q1-yk99	2026	Anonymous	Population pumping of vibrational and rotational quantum states in the triatomic hydrogen ion observed by electron-beam-assisted high-resolution spectroscopy		extra		openalex:MARVEL-I; wos:wos_zz_20261125.tsv
+334	10.1016/j.jqsrt.2026.110104	2026	Salem	Foreign (Ar) temperature-dependent line-broadening and line-shifting effects in N2O		extra		openalex:MARVEL-I; openalex:MARVEL-II; wos:wos_zz_20261125.tsv
+335	10.48550/arxiv.2608.28025	2026	Vasilchenko	Model-free Reconstruction of Molecular Energy Levels by Broadband Kilohertz-accurate Cavity-enhanced Spectroscopy		extra		openalex:MARVEL-I
+336	10.1103/42c4-pc1s	2026	Doran	Ionization and Dissociation Energies of Molecular Hydrogen		extra		openalex:MARVEL-I
+337	10.2139/ssrn.7649971	2026	Sallusti	Empirical Rovibrational Energy Levels of Carbonyl Sulfide and Minor Isotopologues		extra		openalex:MARVEL-I; openalex:MARVEL-III
+338	10.70675/9dfb0030zd195z47bez9bf4z8f543df3ad78	2014	Karlovets	Spectroscopie d'absorption à très haute sensitivité de différents isotopologues du dioxyde de carbone		extra		openalex:MARVEL-I
+339	10.3929/ethz-a-010565081	2015	Eckert	XVIIth International Workshop on Quantum Atomic and Molecular Tunneling in Solids and other Phases: Hotel Dorint – Blüemlisalp, Beatenberg/Interlaken, Switzerland May 31 – June 3, 2015: Hotel Dorint – Blüemlisalp, Beatenberg/Interlaken, Switzerland May 31 – June 3, 2015		extra		openalex:MARVEL-II
+340	10.1051/0004-6361/202661815	2026	Chiavassa	The impact of M-dwarf stellar convection on exoplanetary atmospheric signatures. A 3D radiation-hydrodynamics simulation analysis for high-resolution spectroscopy		extra		openalex:MARVEL-II
+341	10.1039/b701911d	2007	Czakó	Use of a nondirect-product basis for treating singularities in triatomic rotational-vibrational calculations		extra		wos:wos_zz_20261125.tsv; WOS:000248225300005
+342	10.1063/1.4815853	2013	Tennyson	Data structures for ExoMol: Molecular line lists for exoplanet and other atmospheres		extra		wos:wos_zz_20261125.tsv; WOS:000331261500018
+343		2018	Tennyson	The ExoMol Project: Molecular Opacity Calculations at University College London		extra		wos:wos_zz_20261125.tsv; WOS:000442055300016
+344	10.1088/2514-3433/abfa8fch21	2021	Yurchenko	Atomic and Molecular Line Data		extra		wos:wos_zz_20261125.tsv; WOS:000884219200022
+345	10.1093/mnras/stz1818	2019	McKemmish	ExoMol molecular line lists - XXXIII. The spectrum of Titanium Oxide		extra		ZZ Studies sheet (MARVEL update); in neither the OpenAlex nor the WoS citing set

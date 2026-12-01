@@ -15,6 +15,7 @@ rovibrational energy levels for a molecule/isotopologue).
 | Furtenbacher, Császár & Tennyson (2007), *MARVEL: measured active rotational–vibrational energy levels*, J. Mol. Spectrosc. 245, 115–125 | 10.1016/j.jms.2007.07.005 | `W2139332694` | 284 |
 | Furtenbacher & Császár (2012), *MARVEL II: algorithmic improvements*, JQSRT 113, 929–935 | 10.1016/j.jqsrt.2012.01.005 | `W2168850167` | 147 |
 | Tóbiás, Furtenbacher, Tennyson & Császár (2019), *Accurate empirical rovibrational energies and transitions of H2 16O*, PCCP 21, 3473 | 10.1039/C8CP05169K | `W2909363400` | 77 |
+| Árendás et al. (2024), *Verification labels for rovibronic quantum-state energy uncertainties* (MARVEL IV), Sci. Rep. — added 2026-12-01, see `pipeline/wos_union.py` | 10.1038/s41598-023-46665-0 | `W4390670550` | 2 |
 
 Union of the three citing sets, deduplicated by OpenAlex work id: **309 unique works**
 (a secondary dedup by DOI found no additional collisions; 11 works have no DOI).

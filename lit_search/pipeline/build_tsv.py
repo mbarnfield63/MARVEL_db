@@ -74,7 +74,7 @@ for rank in sorted(r for r in D if LO <= r <= HI):
             urls.append(u); kinds.append(k)
     notes = "; ".join(x for x in (note, sw_note, kn) if x)
     if status == "pending":
-        browser.append((rank, key, rec.get("doi", ""), rec.get("cr", {}).get("container", [""])[0] if rec.get("cr") else "", note))
+        browser.append((rank, key, rec.get("doi", ""), ((rec.get("cr") or {}).get("container") or [""])[0], note))
     rows.append([key, rec.get("doi", ""), str(rec.get("year", "")), mols, method, status,
                  "|".join(urls), "|".join(kinds), notes])
 
